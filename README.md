@@ -21,6 +21,26 @@
 
 ---
 
+## Install（安装）
+
+**一行安装**：
+
+```bash
+npx skills add Liu-PenPen/skill-review
+```
+
+常用选项：
+
+| 选项 | 含义 |
+| ---- | ---- |
+| `--list` | 只列出本仓库里可被识别的 skill，不安装 |
+| `-a cursor` | 只安装到 Cursor（若你只用 Cursor，可加上） |
+| `-g` | 安装到用户目录，所有项目共用（默认多为「当前项目」范围，视 CLI 提示为准） |
+| `-y` | 跳过确认，适合脚本/CI |
+
+安装完成后，会在对应的 skills 目录下出现本 skill（`SKILL.md` 里 `name` 为 `skill-reviewer`，目录名一般与该 id 一致）。之后在聊天里用 `/skill-reviewer` 或自然语言触发即可；命令行 lint 路径见下文「直接调用 lint 脚本」，把路径换成你机器上实际安装目录下的 `scripts/lint-skill.mjs`。
+
+---
 
 ## 三种使用方式
 
